@@ -1,0 +1,119 @@
+{
+  "archetypes": [
+    {
+      "group": "slay",
+      "code": "STR_BURST",
+      "name": "力量斩杀",
+      "targets": { "STS_1": -1.4, "STS_2": 0.6, "STS_3": -0.2, "STS_4": -1.2, "STS_5": -0.4, "STS_6": 0.6, "STS_8A": -0.8, "STS_8B": -0.2, "STS_4B": 0.2 },
+      "weights": { "STS_1": 3.0, "STS_2": 2.0, "STS_3": 1.2, "STS_4": 3.0, "STS_5": 1.6, "STS_6": 1.6, "STS_8A": 1.2, "STS_8B": 0.8, "STS_4B": 0.6 },
+      "tags": ["爆发", "输出", "中期大回合"]
+    },
+    {
+      "group": "slay",
+      "code": "CORR_EXHAUST",
+      "name": "腐化消耗",
+      "targets": { "STS_1": 1.6, "STS_2": 0.8, "STS_3": -0.6, "STS_4": 0.6, "STS_5": 0.8, "STS_6": 0.4, "STS_7B": -1.4, "STS_8A": 1.2, "STS_8B": 0.6, "STS_4B": 1.6 },
+      "weights": { "STS_1": 3.0, "STS_2": 2.0, "STS_3": 1.6, "STS_4": 2.0, "STS_5": 2.0, "STS_6": 1.4, "STS_7B": 1.4, "STS_8A": 1.4, "STS_8B": 1.0, "STS_4B": 1.6 },
+      "tags": ["运营", "系统", "资源循环"]
+    },
+    {
+      "group": "slay",
+      "code": "BLOCK_BODYSLAM",
+      "name": "堆甲体撞",
+      "targets": { "STS_1": 1.2, "STS_2": -1.6, "STS_3": -1.2, "STS_4": 1.2, "STS_5": -1.2, "STS_6": -1.2, "STS_7A": 1.8, "STS_8A": 1.6, "STS_8B": 1.4, "STS_4B": 1.2 },
+      "weights": { "STS_1": 2.4, "STS_2": 3.0, "STS_3": 2.2, "STS_4": 2.4, "STS_5": 2.2, "STS_6": 2.2, "STS_7A": 2.0, "STS_8A": 1.8, "STS_8B": 1.6, "STS_4B": 1.4 },
+      "tags": ["厚壳", "稳定", "后期托底"]
+    },
+    {
+      "group": "slay",
+      "code": "STATUS_RUPTURE",
+      "name": "状态与自残转换",
+      "targets": { "STS_1": 0.6, "STS_2": 1.0, "STS_3": -0.2, "STS_4": -0.2, "STS_5": 0.4, "STS_6": 1.4, "STS_7B": -1.6, "STS_8A": 0.2, "STS_4B": 0.6 },
+      "weights": { "STS_1": 2.0, "STS_2": 2.0, "STS_3": 1.2, "STS_4": 1.2, "STS_5": 1.6, "STS_6": 2.6, "STS_7B": 1.6, "STS_8A": 1.0, "STS_4B": 1.0 },
+      "tags": ["转化", "副作用变资源", "波动"]
+    },
+    {
+      "group": "slay",
+      "code": "INFINITE_SUNDIAL",
+      "name": "无限与小牌库",
+      "targets": { "STS_1": 1.0, "STS_2": 2.0, "STS_3": 1.8, "STS_4": 0.6, "STS_5": 1.6, "STS_6": 1.2, "STS_7B": 1.2, "STS_8A": 1.6, "STS_8B": 0.6, "STS_4B": 1.2 },
+      "weights": { "STS_1": 2.4, "STS_2": 3.0, "STS_3": 3.0, "STS_4": 1.6, "STS_5": 2.4, "STS_6": 2.0, "STS_7B": 1.4, "STS_8A": 1.6, "STS_8B": 1.0, "STS_4B": 1.4 },
+      "tags": ["薄牌库", "高上限", "精算"]
+    },
+
+    {
+      "group": "silent",
+      "code": "POISON_CONTROL",
+      "name": "纯毒控制",
+      "targets": { "STS_1": 1.4, "STS_2": -0.8, "STS_3": -0.6, "STS_4": 1.6, "STS_5": 0.2, "STS_6": -0.4, "STS_8A": 1.2, "STS_8B": 1.4, "STS_4B": -1.2 },
+      "weights": { "STS_1": 2.4, "STS_2": 2.4, "STS_3": 1.6, "STS_4": 3.0, "STS_5": 1.4, "STS_6": 1.8, "STS_8A": 1.4, "STS_8B": 1.6, "STS_4B": 1.8 },
+      "tags": ["控制", "长线", "软控"]
+    },
+    {
+      "group": "silent",
+      "code": "SHIV",
+      "name": "刀流",
+      "targets": { "STS_1": -1.2, "STS_2": 0.8, "STS_3": 0.4, "STS_4": -0.8, "STS_5": 1.8, "STS_6": 1.2, "STS_7B": 1.6, "STS_8A": -1.0, "STS_8B": -1.2, "STS_4B": -0.2 },
+      "weights": { "STS_1": 2.8, "STS_2": 2.0, "STS_3": 1.4, "STS_4": 2.6, "STS_5": 3.0, "STS_6": 2.4, "STS_7B": 1.6, "STS_8A": 1.6, "STS_8B": 1.6, "STS_4B": 0.8 },
+      "tags": ["爆发", "高密度操作", "走廊强"]
+    },
+    {
+      "group": "silent",
+      "code": "DISCARD_LOOP",
+      "name": "弃牌循环",
+      "targets": { "STS_1": 1.2, "STS_2": 1.0, "STS_3": 0.0, "STS_4": 0.6, "STS_5": 2.0, "STS_6": 0.6, "STS_7B": 2.0, "STS_8A": 0.2, "STS_8B": 0.6, "STS_4B": -0.6 },
+      "weights": { "STS_1": 2.2, "STS_2": 2.2, "STS_3": 1.4, "STS_4": 2.0, "STS_5": 3.0, "STS_6": 2.0, "STS_7B": 2.2, "STS_8A": 1.2, "STS_8B": 1.2, "STS_4B": 1.0 },
+      "tags": ["循环", "高密度操作", "资源流动"]
+    },
+    {
+      "group": "silent",
+      "code": "FINALE_PYRAMID",
+      "name": "终幕与金字塔控制",
+      "targets": { "STS_1": 1.4, "STS_2": 2.0, "STS_3": 1.0, "STS_4": 1.2, "STS_5": 2.0, "STS_6": 1.8, "STS_8A": 1.4, "STS_8B": 0.8, "STS_4B": 0.8 },
+      "weights": { "STS_1": 2.2, "STS_2": 3.0, "STS_3": 2.2, "STS_4": 2.2, "STS_5": 3.0, "STS_6": 2.8, "STS_8A": 1.6, "STS_8B": 1.2, "STS_4B": 1.2 },
+      "tags": ["高上限", "精算", "控手"]
+    },
+
+    {
+      "group": "defect",
+      "code": "FROST_FOCUS",
+      "name": "冰霜专注壳",
+      "targets": { "STS_1": 2.0, "STS_2": -2.0, "STS_3": -0.8, "STS_4": 1.2, "STS_5": 0.0, "STS_6": -1.2, "STS_7A": 1.4, "STS_8A": 1.8, "STS_8B": 2.0, "STS_4B": 2.0 },
+      "weights": { "STS_1": 3.0, "STS_2": 3.0, "STS_3": 1.8, "STS_4": 2.2, "STS_5": 1.2, "STS_6": 2.4, "STS_7A": 1.6, "STS_8A": 1.8, "STS_8B": 2.2, "STS_4B": 2.4 },
+      "tags": ["运营", "稳定", "系统压制"]
+    },
+    {
+      "group": "defect",
+      "code": "LIGHTNING",
+      "name": "闪电通道",
+      "targets": { "STS_1": -1.0, "STS_2": 0.0, "STS_3": 0.0, "STS_4": -1.0, "STS_5": 0.2, "STS_6": 0.2, "STS_8A": -1.2, "STS_8B": -0.6, "STS_4B": 0.6 },
+      "weights": { "STS_1": 2.8, "STS_2": 1.6, "STS_3": 1.2, "STS_4": 2.8, "STS_5": 1.6, "STS_6": 1.6, "STS_8A": 1.8, "STS_8B": 1.2, "STS_4B": 1.0 },
+      "tags": ["爆发", "顺滑", "多目标"]
+    },
+    {
+      "group": "defect",
+      "code": "DARK_BURST",
+      "name": "黑球爆发",
+      "targets": { "STS_1": 1.0, "STS_2": 1.2, "STS_3": 0.2, "STS_4": -0.2, "STS_5": 1.2, "STS_6": 1.2, "STS_8A": 1.6, "STS_8B": 0.8, "STS_4B": 1.2 },
+      "weights": { "STS_1": 2.4, "STS_2": 2.4, "STS_3": 1.2, "STS_4": 2.0, "STS_5": 2.0, "STS_6": 2.4, "STS_8A": 2.0, "STS_8B": 1.2, "STS_4B": 1.2 },
+      "tags": ["阈值爆发", "延迟", "顺序感"]
+    },
+    {
+      "group": "defect",
+      "code": "POWERS_ENGINE",
+      "name": "能力流",
+      "targets": { "STS_1": 2.0, "STS_2": 1.4, "STS_3": -0.6, "STS_4": 0.6, "STS_5": 0.0, "STS_6": 0.6, "STS_8A": 1.8, "STS_8B": 1.2, "STS_4B": 2.0 },
+      "weights": { "STS_1": 3.0, "STS_2": 2.6, "STS_3": 1.6, "STS_4": 1.8, "STS_5": 1.4, "STS_6": 2.0, "STS_8A": 2.2, "STS_8B": 1.6, "STS_4B": 2.0 },
+      "tags": ["运营", "发动机", "系统压制"]
+    },
+    {
+      "group": "defect",
+      "code": "AFO_ZERO",
+      "name": "零费回收与万物一心",
+      "targets": { "STS_1": -0.8, "STS_2": 1.4, "STS_3": 1.0, "STS_4": -0.6, "STS_5": 1.6, "STS_6": 1.2, "STS_7B": 2.0, "STS_8A": -0.2, "STS_8B": -0.6, "STS_4B": 1.0 },
+      "weights": { "STS_1": 2.4, "STS_2": 2.4, "STS_3": 2.0, "STS_4": 2.4, "STS_5": 2.8, "STS_6": 2.4, "STS_7B": 2.2, "STS_8A": 1.2, "STS_8B": 1.4, "STS_4B": 1.4 },
+      "tags": ["0费", "回收", "高密度操作"]
+    }
+  ]
+}
+
